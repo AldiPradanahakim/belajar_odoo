@@ -68,6 +68,7 @@ Environment development Odoo 17 berbasis Docker Compose, lengkap dengan PostgreS
 | `make psql` | Shell PostgreSQL interaktif |
 | `make logs odoo` | Log container Odoo |
 | `make logs db` | Log container PostgreSQL |
+| `make addon <nama_modul>` | Restart stack dan upgrade modul, mis. `make addon estate` |
 
 Default database untuk `make console` dan `make psql` adalah `odoo_development`; override dengan `make console WEB_DB_NAME=nama_db`.
 
