@@ -1,0 +1,21 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Odoo runtime data (filestore, sessions, PostgreSQL data)
+var/lib/
+
+# Odoo instance config (contains DB credentials and admin password hash)
+etc/odoo/odoo.conf
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Logs / editor / OS
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
