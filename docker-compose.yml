@@ -10,6 +10,7 @@ services:
       - ./etc/odoo:/etc/odoo
       - ./addons:/mnt/extra-addons
       - ./var/lib/odoo:/var/lib/odoo
+    command: --dev=xml
     depends_on:
       - odoo-postgres
     networks:
